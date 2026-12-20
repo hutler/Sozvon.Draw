@@ -1,0 +1,916 @@
+diff --git a/apps/client/src/assets/ar.json b/apps/client/src/assets/ar.json
+index 9c522ca2bf8fbd5940bd61ce50eb77f63b4dbe84..33cf335ed5bcbb3ffaf288e6d3e08bd2fd47ec44 100644
+--- a/apps/client/src/assets/ar.json
++++ b/apps/client/src/assets/ar.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "الرسم على الشاشة",
++	"ink.clear": "مسح الرسومات",
++	"ink.lock": "تعطيل الرسم",
++	"ink.unlock": "تفعيل الرسم",
+ 	"menu.create_meeting": "إنشاء اجتماع",
+ 	"menu.create_p2p_meeting": "إنشاء اجتماع P2P",
+ 	"menu.p2p_hint": "أقصى خصوصية",
+diff --git a/apps/client/src/assets/de.json b/apps/client/src/assets/de.json
+index 21b0ba7eb763ecb8f04c57d130ec48a697932e97..e2a957e4ec6e0fa2483ca69cfab309bacc1dd3b1 100644
+--- a/apps/client/src/assets/de.json
++++ b/apps/client/src/assets/de.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "Auf dem Bildschirm zeichnen",
++	"ink.clear": "Zeichnungen löschen",
++	"ink.lock": "Zeichnen sperren",
++	"ink.unlock": "Zeichnen erlauben",
+ 	"menu.create_meeting": "Meeting erstellen",
+ 	"menu.create_p2p_meeting": "P2P-Meeting erstellen",
+ 	"menu.p2p_hint": "maximale Privatsphäre",
+diff --git a/apps/client/src/assets/en.json b/apps/client/src/assets/en.json
+index 613186a57ef15db55dd46151383357194754dacc..b61973a055abc0e7f2940cc4a045efb8b4005224 100644
+--- a/apps/client/src/assets/en.json
++++ b/apps/client/src/assets/en.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "Draw on screen",
++	"ink.clear": "Clear drawings",
++	"ink.lock": "Disable drawing",
++	"ink.unlock": "Enable drawing",
+ 	"menu.create_meeting": "Create meeting",
+ 	"menu.create_p2p_meeting": "Create P2P meeting",
+ 	"menu.p2p_hint": "maximum privacy",
+diff --git a/apps/client/src/assets/es.json b/apps/client/src/assets/es.json
+index 1eef00c2b30b0489e82c171255698a2f49f5007e..c49503cafc09d025023b179b6d5105fff54e8c16 100644
+--- a/apps/client/src/assets/es.json
++++ b/apps/client/src/assets/es.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "Dibujar en pantalla",
++	"ink.clear": "Borrar dibujos",
++	"ink.lock": "Desactivar dibujo",
++	"ink.unlock": "Activar dibujo",
+ 	"menu.create_meeting": "Crear reunión",
+ 	"menu.create_p2p_meeting": "Crear reunión P2P",
+ 	"menu.p2p_hint": "máxima privacidad",
+diff --git a/apps/client/src/assets/fr.json b/apps/client/src/assets/fr.json
+index e04d839dce09378ac8778b0dd1ac7bbe1b23c17c..fc12690def6bd5558a89e5d90fdbb35b0cfaeaea 100644
+--- a/apps/client/src/assets/fr.json
++++ b/apps/client/src/assets/fr.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "Dessiner à l’écran",
++	"ink.clear": "Effacer les dessins",
++	"ink.lock": "Désactiver le dessin",
++	"ink.unlock": "Activer le dessin",
+ 	"menu.create_meeting": "Créer une réunion",
+ 	"menu.create_p2p_meeting": "Créer une réunion P2P",
+ 	"menu.p2p_hint": "confidentialité maximale",
+diff --git a/apps/client/src/assets/ja.json b/apps/client/src/assets/ja.json
+index 109bcd59743f6490cd97cf8df59a3761c533c1a3..0da54f2aa3d970cb907c610a932d72a629062044 100644
+--- a/apps/client/src/assets/ja.json
++++ b/apps/client/src/assets/ja.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "画面に描く",
++	"ink.clear": "描画を消去",
++	"ink.lock": "描画を禁止",
++	"ink.unlock": "描画を許可",
+ 	"menu.create_meeting": "会議を作成",
+ 	"menu.create_p2p_meeting": "P2P会議を作成",
+ 	"menu.p2p_hint": "最大限のプライバシー",
+diff --git a/apps/client/src/assets/ko.json b/apps/client/src/assets/ko.json
+index 649955c1211728f920b96280cbfd187df8f1107f..9c38c7f337defa652479d4ce96907690d8b52036 100644
+--- a/apps/client/src/assets/ko.json
++++ b/apps/client/src/assets/ko.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "화면에 그리기",
++	"ink.clear": "그림 지우기",
++	"ink.lock": "그리기 금지",
++	"ink.unlock": "그리기 허용",
+ 	"menu.create_meeting": "회의 만들기",
+ 	"menu.create_p2p_meeting": "P2P 회의 만들기",
+ 	"menu.p2p_hint": "최대 프라이버시",
+diff --git a/apps/client/src/assets/pt.json b/apps/client/src/assets/pt.json
+index 9152ef194cca67ae1152c052d5ad00ae9b78df27..cc524c5b91163b8cbbddb47f8d07d45f7d6af786 100644
+--- a/apps/client/src/assets/pt.json
++++ b/apps/client/src/assets/pt.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "Desenhar na tela",
++	"ink.clear": "Limpar desenhos",
++	"ink.lock": "Desativar desenho",
++	"ink.unlock": "Ativar desenho",
+ 	"menu.create_meeting": "Criar reunião",
+ 	"menu.create_p2p_meeting": "Criar reunião P2P",
+ 	"menu.p2p_hint": "privacidade máxima",
+diff --git a/apps/client/src/assets/ru.json b/apps/client/src/assets/ru.json
+index a94a811777f79fcc9c8c601b01e32f8542661b16..3803a785c14484fabf5bf96248b83a85745986e3 100644
+--- a/apps/client/src/assets/ru.json
++++ b/apps/client/src/assets/ru.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "Рисовать на экране",
++	"ink.clear": "Очистить рисунки",
++	"ink.lock": "Запретить рисование",
++	"ink.unlock": "Разрешить рисование",
+ 	"menu.create_meeting": "Создать встречу",
+ 	"menu.create_p2p_meeting": "Создать P2P встречу",
+ 	"menu.p2p_hint": "максимум приватности",
+diff --git a/apps/client/src/assets/zh.json b/apps/client/src/assets/zh.json
+index f60b0726d7d4ddfdaaf64e9d89aa1fd84f587497..ba21c448a2d6ab28752aac85235c7be8c3828821 100644
+--- a/apps/client/src/assets/zh.json
++++ b/apps/client/src/assets/zh.json
+@@ -1,4 +1,8 @@
+ {
++	"ink.draw": "在屏幕上绘制",
++	"ink.clear": "清除绘图",
++	"ink.lock": "禁止绘图",
++	"ink.unlock": "允许绘图",
+ 	"menu.create_meeting": "创建会议",
+ 	"menu.create_p2p_meeting": "创建P2P会议",
+ 	"menu.p2p_hint": "最大隐私",
+diff --git a/apps/client/src/components/icon.jsx b/apps/client/src/components/icon.jsx
+index 9508c11e67df366c67cc3c845e2d27c35121affa..fe36132f41f442c0317aae0bca76a800a3b97b4b 100644
+--- a/apps/client/src/components/icon.jsx
++++ b/apps/client/src/components/icon.jsx
+@@ -19,6 +19,9 @@ const glyphs = {
+ };
+ 
+ const paths = {
++	eraser: <path d="m3 13 10-10 8 8-10 10H8l-5-5a2 2 0 0 1 0-3Zm5-5 8 8M9 21h12" />,
++	unlocked: <><rect x="4" y="10" width="16" height="11" rx="3" /><path d="M8 10V7a4 4 0 0 1 8 0M12 14v3" transform="translate(-1 0)" /></>,
++	locked: <><rect x="4" y="10" width="16" height="11" rx="3" /><path d="M8 10V7a4 4 0 0 1 8 0v3M12 14v3" /></>,
+ 	chevronDown: <path d="m6 9 6 6 6-6" />,
+ 	edit: <><path d="m16 3 5 5M4 20l5-1L21 7a2 2 0 0 0-5-5L4 14l-1 7Z" /></>,
+ 	arrow: <><path d="M5 12h14M13 6l6 6-6 6" /></>,
+diff --git a/apps/client/src/components/screen-ink.jsx b/apps/client/src/components/screen-ink.jsx
+new file mode 100644
+index 0000000000000000000000000000000000000000..4d5e9932cbda0b88526efeab7b953e4232bb896a
+--- /dev/null
++++ b/apps/client/src/components/screen-ink.jsx
+@@ -0,0 +1,166 @@
++import React, { useEffect, useRef, useState, useSyncExternalStore } from "react";
++
++import Icon from "@/components/icon.jsx";
++import { inkColor } from "@/controllers/screen-ink.js";
++import { t } from "@/utils/locale.js";
++
++import styles from "./screen-ink.module.css";
++
++function drawPath(ctx, points, color, width, height) {
++	ctx.beginPath();
++	for (let i = 0; i < points.length; i += 2) ctx.lineTo(points[i] * width / 10000, points[i + 1] * height / 10000);
++	if (points.length === 2) ctx.lineTo(points[0] * width / 10000 + 0.01, points[1] * height / 10000);
++	ctx.lineWidth = 5;
++	ctx.strokeStyle = "#10182099";
++	ctx.stroke();
++	ctx.lineWidth = 3;
++	ctx.strokeStyle = color;
++	ctx.stroke();
++}
++
++export default function ScreenInkLayer({ ink, owner, videoRef, compact }) {
++	const board = useSyncExternalStore(ink.subscribe, () => ink.boards.get(owner));
++	const [ active, setActive ] = useState(false);
++	const canvasRef = useRef(null);
++	const enabled = board?.enabled;
++	const drawing = enabled && active && !compact;
++	const mine = ink.me === owner;
++	const color = inkColor(ink.me || "");
++
++	useEffect(() => {
++		if (!enabled || compact) setActive(false);
++		if (!drawing) return;
++		function escape(e) {
++			if (e.key === "Escape") setActive(false);
++		}
++		document.addEventListener("keydown", escape);
++		return () => document.removeEventListener("keydown", escape);
++	}, [ drawing, enabled, compact ]);
++
++	useEffect(() => {
++		const canvas = canvasRef.current;
++		const video = videoRef.current;
++		if (!canvas || !video || !board) return;
++		const ctx = canvas.getContext("2d");
++		let width = 0, height = 0, frame = 0, timer = null;
++		let pointer = null, pending = [], last = null;
++
++		function paint() {
++			frame = 0;
++			ctx.clearRect(0, 0, width, height);
++			const now = performance.now();
++			let fading = false;
++			for (const { points, color, until } of board.segments) {
++				if (until <= now) continue;
++				ctx.globalAlpha = Math.min(1, (until - now) / 800);
++				if (ctx.globalAlpha < 1) fading = true;
++				drawPath(ctx, points, color, width, height);
++			}
++			ctx.globalAlpha = 1;
++			if (pending.length) drawPath(ctx, pending, color, width, height);
++			if (fading) invalidate();
++			else if (board.segments.length) {
++				clearTimeout(fadeTimer);
++				fadeTimer = setTimeout(invalidate, Math.max(16, board.segments[0].until - now - 800));
++			}
++		}
++
++		let fadeTimer;
++		function invalidate() {
++			if (!frame) frame = requestAnimationFrame(paint);
++		}
++
++		function resize() {
++			const scale = Math.min(video.clientWidth / video.videoWidth, video.clientHeight / video.videoHeight);
++			if (!Number.isFinite(scale) || scale <= 0 || !video.videoWidth || !video.videoHeight) return;
++			width = video.videoWidth * scale;
++			height = video.videoHeight * scale;
++			canvas.style.width = width + "px";
++			canvas.style.height = height + "px";
++			const ratio = Math.min(devicePixelRatio || 1, 2);
++			canvas.width = Math.round(width * ratio);
++			canvas.height = Math.round(height * ratio);
++			ctx.setTransform(ratio, 0, 0, ratio, 0, 0);
++			ctx.lineCap = ctx.lineJoin = "round";
++			invalidate();
++		}
++
++		function flush() {
++			clearTimeout(timer);
++			timer = null;
++			if (!pending.length || ink.boards.get(owner) !== board) return;
++			const points = pending;
++			pending = [];
++			ink.append(owner, ink.me, points);
++			ink.publish(owner, board, points);
++		}
++
++		function point(e) {
++			if (pointer !== e.pointerId || !width || !height) return;
++			const box = canvas.getBoundingClientRect();
++			const x = Math.round(10000 * (e.clientX - box.left) / box.width);
++			const y = Math.round(10000 * (e.clientY - box.top) / box.height);
++			if (x < 0 || y < 0 || x > 10000 || y > 10000) {
++				flush();
++				last = null;
++				return;
++			}
++			if (last && last[0] === x && last[1] === y) return;
++			if (!pending.length && last) pending.push(...last);
++			if (pending.length >= 64) pending.splice(-2);
++			pending.push(x, y);
++			last = [ x, y ];
++			timer ??= setTimeout(flush, 40);
++			invalidate();
++		}
++
++		function start(e) {
++			if (!drawing || e.button !== 0 || pointer !== null) return;
++			canvas.setPointerCapture(e.pointerId);
++			pointer = e.pointerId;
++			point(e);
++		}
++
++		function finish(e) {
++			if (pointer !== e.pointerId) return;
++			if (e.type === "pointerup") point(e);
++			flush();
++			pointer = last = null;
++		}
++
++		const observer = new ResizeObserver(resize);
++		observer.observe(video);
++		video.addEventListener("resize", resize);
++		video.addEventListener("loadedmetadata", resize);
++		resize();
++		const unsubscribe = ink.subscribe((id) => {
++			if (id === owner) invalidate();
++		});
++		canvas.onpointerdown = start;
++		canvas.onpointermove = point;
++		canvas.onpointerup = canvas.onpointercancel = canvas.onlostpointercapture = finish;
++		return () => {
++			unsubscribe();
++			observer.disconnect();
++			video.removeEventListener("resize", resize);
++			video.removeEventListener("loadedmetadata", resize);
++			canvas.onpointerdown = canvas.onpointermove = canvas.onpointerup = canvas.onpointercancel = canvas.onlostpointercapture = null;
++			clearTimeout(timer);
++			clearTimeout(fadeTimer);
++			cancelAnimationFrame(frame);
++			ctx.clearRect(0, 0, width, height);
++		};
++	}, [ ink, owner, board, videoRef, drawing, color ]);
++
++	if (!board?.key) return null;
++	const pencil = t("ink.draw");
++	const lock = t(enabled ? "ink.lock" : "ink.unlock");
++	return <>
++		<canvas ref={canvasRef} className={styles.canvas} data-drawing={!!drawing} aria-hidden="true" data-no-driving-gesture={drawing || undefined} />
++		{!compact && (mine || enabled) && <div className={styles.tools} data-no-driving-gesture style={{ "--ink": color }}>
++			{enabled && <button type="button" aria-label={pencil} title={pencil} aria-pressed={!!drawing} onClick={() => setActive(!active)}><Icon name="edit" size={18} /></button>}
++			{mine && enabled && <button type="button" aria-label={t("ink.clear")} title={t("ink.clear")} onClick={() => ink.clear(true)}><Icon name="eraser" size={18} /></button>}
++			{mine && <button type="button" aria-label={lock} title={lock} aria-pressed={!enabled} onClick={() => ink.clear(!enabled)}><Icon name={enabled ? "unlocked" : "locked"} size={17} /></button>}
++		</div>}
++	</>;
++}
+diff --git a/apps/client/src/components/screen-ink.module.css b/apps/client/src/components/screen-ink.module.css
+new file mode 100644
+index 0000000000000000000000000000000000000000..41d8f38c1ab79766091615ae7a28e9b69a200aaf
+--- /dev/null
++++ b/apps/client/src/components/screen-ink.module.css
+@@ -0,0 +1,54 @@
++.canvas {
++	position: absolute;
++	left: 50%;
++	top: 50%;
++	transform: translate(-50%, -50%);
++	width: 0;
++	height: 0;
++	pointer-events: none;
++}
++
++.canvas[data-drawing="true"] {
++	pointer-events: auto;
++	touch-action: none;
++	cursor: crosshair;
++}
++
++.tools {
++	position: absolute;
++	top: 10px;
++	inset-inline-start: 10px;
++	display: flex;
++	gap: 2px;
++	padding: 2px;
++	background: #121720dc;
++	border: 1px solid #ffffff30;
++	border-radius: 12px;
++	backdrop-filter: blur(8px);
++}
++
++.tools button {
++	display: grid;
++	place-items: center;
++	width: 32px;
++	height: 32px;
++	border-radius: 9px;
++	color: white;
++	background: transparent;
++	border: 0;
++	padding: 0;
++	cursor: pointer;
++}
++
++.tools button:hover { background: #ffffff29; }
++.tools button[aria-pressed="true"] { background: var(--ink); color: #141721; }
++.tools button:focus-visible { outline: 2px solid white; }
++
++@media (pointer: coarse) {
++	.tools button { width: 37px; height: 37px; }
++}
++
++@container (max-width: 265px) {
++	.tools { top: 4px; inset-inline-start: 4px; gap: 0; }
++	.tools button { width: 28px; height: 28px; }
++}
+diff --git a/apps/client/src/controllers/base-room-controller.js b/apps/client/src/controllers/base-room-controller.js
+index f9c9445da69fb5e05e4846600b0917ab0da26505..c29824a733ef03eab11db787cea46d174a14dd19 100644
+--- a/apps/client/src/controllers/base-room-controller.js
++++ b/apps/client/src/controllers/base-room-controller.js
+@@ -1,6 +1,7 @@
+ import { Track } from "livekit-client";
+ import { runInAction } from "mobx";
+ 
++import { ScreenInk } from "@/controllers/screen-ink.js";
+ import { RoomData } from "@/data/room-data.js";
+ import root from "@/data/root-data.js";
+ import { UserData } from "@/data/user-data.js";
+@@ -10,6 +11,7 @@ import { generateRoboName } from "@/utils/user-generator.js";
+ import { isEmpty, isValid } from "@/utils/utils.js";
+ 
+ export class BaseRoomController {
++	ink = new ScreenInk((message, target) => this.sendInk(message, target));
+ 	room = null;
+ 	actionInProgress = false;
+ 
+@@ -242,6 +244,9 @@ export class BaseRoomController {
+ 		for (const [ , participant ] of this.room.remoteParticipants) {
+ 			tracks[participant.identity] = this.buildTrackInfo(participant);
+ 		}
++		if (root.room.entered && root.room.state === "connected") {
++			this.ink.sync(this.room.localParticipant.identity, tracks);
++		}
+ 
+ 		runInAction(() => {
+ 			let triggerUsers = false;
+@@ -412,6 +417,7 @@ export class BaseRoomController {
+ 	}
+ 
+ 	resetState() {
++		this.ink.reset();
+ 		runInAction(() => {
+ 			root.room = null;
+ 		});
+diff --git a/apps/client/src/controllers/livekit-room-controller.js b/apps/client/src/controllers/livekit-room-controller.js
+index 57922af6806690733ba1238c1cf16eb257ba3bb6..0e81c09f7432af6eafcb771a3af1f5e821761f76 100644
+--- a/apps/client/src/controllers/livekit-room-controller.js
++++ b/apps/client/src/controllers/livekit-room-controller.js
+@@ -5,6 +5,7 @@ import { runInAction } from "mobx";
+ import appConfig from "@/config.js";
+ import { BACKGROUND_BLUR_RADIUS } from "@/constants.js";
+ import { BaseRoomController } from "@/controllers/base-room-controller.js";
++import { INK } from "@/controllers/screen-ink.js";
+ import root from "@/data/root-data.js";
+ import { jsonFetch } from "@/utils/fetch.js";
+ import { t } from "@/utils/locale.js";
+@@ -329,6 +330,7 @@ export class LiveKitRoomController extends BaseRoomController {
+ 			};
+ 
+ 			this.screencastTrack = track;
++			this.scanTracks();
+ 
+ 			runInAction(() => {
+ 				root.room.screencast = true;
+@@ -350,6 +352,7 @@ export class LiveKitRoomController extends BaseRoomController {
+ 			await this.room.localParticipant.unpublishTrack(this.screencastTrack);
+ 			this.screencastTrack.stop();
+ 			this.screencastTrack = null;
++			this.scanTracks();
+ 
+ 			runInAction(() => {
+ 				root.room.screencast = false;
+@@ -372,6 +375,15 @@ export class LiveKitRoomController extends BaseRoomController {
+ 		this.room.localParticipant.publishData(data, { reliable: true });
+ 	}
+ 
++	sendInk(message, target) {
++		if (!this.room || this.room.state !== "connected") return;
++		const payload = new TextEncoder().encode(JSON.stringify(message));
++		this.room.localParticipant.publishData(payload, {
++			topic: INK, reliable: message.op !== "line",
++			destinationIdentities: target ? [ target ] : undefined,
++		}).catch(() => {});
++	}
++
+ 	// --- Chat ---
+ 
+ 	sendMessage(text) {
+@@ -403,6 +415,7 @@ export class LiveKitRoomController extends BaseRoomController {
+ 		const room = new Room({ dynacast: true });
+ 
+ 		room.on("connectionStateChanged", (state) => {
++			if (state !== "connected") this.ink.reset(true);
+ 			console.log("Connection state:", state);
+ 			runInAction(() => {
+ 				if (isValid(root.room)) {
+@@ -418,10 +431,13 @@ export class LiveKitRoomController extends BaseRoomController {
+ 			}
+ 		});
+ 
+-		room.on("dataReceived", (payload, participant) => {
++		room.on("dataReceived", (payload, participant, kind, topic) => {
+ 			try {
++				if (!participant || (topic === INK && payload.length > 1200)) return;
+ 				const msg = JSON.parse(new TextDecoder().decode(payload));
+-				if (msg.type === "chat") {
++				if (topic === INK) {
++					this.ink.receive(participant.identity, msg);
++				} else if (msg.type === "chat" && typeof msg.text === "string") {
+ 					runInAction(() => {
+ 						root.room.messages.push({ identity: participant.identity, text: msg.text, timestamp: Date.now() });
+ 						root.room.messagesTrigger += 1;
+diff --git a/apps/client/src/controllers/p2p-room-controller.js b/apps/client/src/controllers/p2p-room-controller.js
+index 7b86dc5cdbc744660125e5be1b7853873b5e59ac..af6f803ad0b752f3f795a0700d7371cf430d6602 100644
+--- a/apps/client/src/controllers/p2p-room-controller.js
++++ b/apps/client/src/controllers/p2p-room-controller.js
+@@ -5,6 +5,7 @@ import { runInAction } from "mobx";
+ import appConfig from "@/config.js";
+ import { BACKGROUND_BLUR_RADIUS } from "@/constants.js";
+ import { BaseRoomController } from "@/controllers/base-room-controller.js";
++import { INK } from "@/controllers/screen-ink.js";
+ import root from "@/data/root-data.js";
+ import { jsonFetch } from "@/utils/fetch.js";
+ import { t } from "@/utils/locale.js";
+@@ -517,6 +518,32 @@ class RoomShim {
+ 		}
+ 	}
+ 
++	sendInk(message, target) {
++		const payload = JSON.stringify(message);
++		for (const [ id, peer ] of this._peers) {
++			if (target && id !== target) continue;
++			const line = message.op === "line";
++			const channel = line ? peer.inkChannel : peer.dataChannel;
++			if (channel?.readyState !== "open" || (line && channel.bufferedAmount > 8192)) continue;
++			try {
++				channel.send(payload);
++			} catch {}
++		}
++	}
++
++	_setupInkChannel(channel, identity) {
++		const peer = this._peers.get(identity);
++		if (!peer || peer.inkChannel) return channel.close();
++		peer.inkChannel = channel;
++		channel.onmessage = ({ data }) => {
++			if (typeof data !== "string" || data.length > 1200 || this._peers.get(identity) !== peer) return;
++			try {
++				const message = JSON.parse(data);
++				if (message?.op === "line") this._emit("ink", identity, message);
++			} catch {}
++		};
++	}
++
+ 	// --- Internal: signaling ---
+ 
+ 	_sendSignal(targetIdentity, message) {
+@@ -575,6 +602,8 @@ class RoomShim {
+ 		}
+ 
+ 		connection.ondatachannel = (event) => {
++			if (event.channel.label === INK) return this._setupInkChannel(event.channel, identity);
++			if (event.channel.label !== "chat") return;
+ 			const peer = this._peers.get(identity);
+ 			if (peer) {
+ 				peer.dataChannel = event.channel;
+@@ -958,6 +987,7 @@ class RoomShim {
+ 		const onOpen = () => {
+ 			this._sendPendingHints(identity, channel);
+ 			this._emit("dataChannelOpen", identity);
++			channel.send(JSON.stringify({ type: INK, op: "hello" }));
+ 		};
+ 
+ 		channel.onopen = onOpen;
+@@ -969,7 +999,15 @@ class RoomShim {
+ 		channel.onmessage = (event) => {
+ 			try {
+ 				const msg = JSON.parse(event.data);
+-				if (msg.type === "chat") {
++				if (msg.type === INK) {
++					const peer = this._peers.get(identity);
++					if (peer?.dataChannel !== channel || event.data.length > 1200) return;
++					// Older clients assume every new channel is for chat. Wait for capability negotiation.
++					if (msg.op === "hello" && peer.isInitiator && !peer.inkChannel) {
++						this._setupInkChannel(peer.connection.createDataChannel(INK, { ordered: false, maxRetransmits: 0 }), identity);
++					}
++					if (msg.op !== "line") this._emit("ink", identity, msg);
++				} else if (msg.type === "chat" && typeof msg.text === "string") {
+ 					this._emit("dataReceived", msg, identity);
+ 				} else if (msg.type === "name") {
+ 					this._emit("nameReceived", msg.name, identity, msg.color);
+@@ -1355,6 +1393,7 @@ export class P2PRoomController extends BaseRoomController {
+ 			rawTrack.onended = () => {
+ 				this.unpublishScreencast();
+ 			};
++			this.scanTracks();
+ 
+ 			runInAction(() => {
+ 				root.room.screencast = true;
+@@ -1377,6 +1416,7 @@ export class P2PRoomController extends BaseRoomController {
+ 			this.room.localParticipant.removeTrackBySource(Track.Source.ScreenShare);
+ 			this.screencastTrack.stop();
+ 			this.screencastTrack = null;
++			this.scanTracks();
+ 
+ 			runInAction(() => {
+ 				root.room.screencast = false;
+@@ -1395,6 +1435,10 @@ export class P2PRoomController extends BaseRoomController {
+ 		this.room.sendData(payload);
+ 	}
+ 
++	sendInk(message, target) {
++		this.room?.sendInk(message, target);
++	}
++
+ 	// --- Chat ---
+ 
+ 	sendMessage(text) {
+@@ -1448,6 +1492,7 @@ export class P2PRoomController extends BaseRoomController {
+ 		});
+ 		room.on("trackUnsubscribed", () => this.scanTracks());
+ 
++		room.on("ink", (identity, msg) => this.ink.receive(identity, msg));
+ 		room.on("dataReceived", (msg, senderIdentity) => {
+ 			runInAction(() => {
+ 				root.room.messages.push({ identity: senderIdentity, text: msg.text, timestamp: Date.now() });
+@@ -1460,12 +1505,15 @@ export class P2PRoomController extends BaseRoomController {
+ 		});
+ 
+ 		room.on("dataChannelOpen", (identity) => {
++			this.ink.announce(identity);
++			room.sendInk({ type: INK, op: "query" }, identity);
+ 			if (isEmpty(this._currentName)) return;
+ 			const payload = JSON.stringify({ type: "name", name: this._currentName, color: root.settings.avatarColor });
+ 			this.room?.sendDataTo(identity, payload);
+ 		});
+ 
+ 		room.on("disconnected", () => {
++			this.ink.reset(true);
+ 			if (!this.stopped) {
+ 				p2pLog("Disconnected: scheduling reconnect...");
+ 				this.scheduleReconnect(roomId);
+diff --git a/apps/client/src/controllers/screen-ink.js b/apps/client/src/controllers/screen-ink.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..afe7dcb0c2493128de72aed73248250b299c80f9
+--- /dev/null
++++ b/apps/client/src/controllers/screen-ink.js
+@@ -0,0 +1,135 @@
++export const INK = "draw.v1";
++export const LIFETIME = 5000;
++const UUID = /^[a-f0-9-]{36}$/;
++const MAX_SEGMENTS = 900;
++
++export function inkColor(identity) {
++	let hash = 0;
++	for (const c of identity) hash = (hash * 31 + c.charCodeAt(0)) >>> 0;
++	return `hsl(${hash % 360} 95% 65%)`;
++}
++
++// Every segment starts with an absolute point. Losing a packet never joins two strokes.
++export function validPoints(points) {
++	return Array.isArray(points) && points.length >= 2 && points.length <= 64 && points.length % 2 === 0 &&
++		points.every((n) => Number.isInteger(n) && n >= 0 && n <= 10000);
++}
++
++export class ScreenInk {
++	boards = new Map();
++	listeners = new Set();
++	limits = new Map();
++
++	constructor(send) {
++		this.send = send;
++	}
++
++	subscribe = (fn) => {
++		this.listeners.add(fn);
++		return () => this.listeners.delete(fn);
++	};
++
++	notify(owner) {
++		for (const fn of this.listeners) fn(owner);
++	}
++
++	reset(reconnecting = false) {
++		if (!reconnecting) this.lockedSid = null;
++		for (const owner of this.boards.keys()) this.remove(owner);
++		this.limits.clear();
++		this.me = null;
++	}
++
++	remove(owner) {
++		clearTimeout(this.boards.get(owner)?.timer);
++		clearTimeout(this.boards.get(owner)?.retry);
++		this.boards.delete(owner);
++		this.notify(owner);
++	}
++
++	// Track SIDs are local in P2P. Use them only to detect replacement here.
++	sync(me, tracks) {
++		this.me = me;
++		for (const [ owner, board ] of this.boards) {
++			if (!tracks[owner]?.screencast || tracks[owner].screencastSid !== board.sid) this.remove(owner);
++		}
++		for (const [ owner, track ] of Object.entries(tracks)) {
++			if (!track.screencast || this.boards.has(owner)) continue;
++			const board = { sid: track.screencastSid, segments: [] };
++			this.boards.set(owner, board);
++			if (owner === me) {
++				this.clear(this.lockedSid !== board.sid);
++			} else {
++				// Media can arrive before the data channel is ready.
++				const query = () => this.send({ type: INK, op: "query" }, owner);
++				board.retry = setTimeout(query, 2000);
++				query();
++			}
++		}
++	}
++
++	announce(target) {
++		const board = this.boards.get(this.me);
++		if (board?.key) this.send({ type: INK, op: "state", key: board.key, enabled: board.enabled }, target);
++	}
++
++	// A fresh key also invalidates packets still in flight at clear/lock time.
++	clear(enabled) {
++		if (!this.boards.has(this.me)) return;
++		this.lockedSid = enabled ? null : this.boards.get(this.me).sid;
++		this.replace(this.me, crypto.randomUUID(), enabled);
++		this.announce();
++	}
++
++	replace(owner, key, enabled) {
++		const board = this.boards.get(owner);
++		if (!board || board.key === key) return;
++		clearTimeout(board.timer);
++		clearTimeout(board.retry);
++		this.boards.set(owner, { sid: board.sid, key, enabled, segments: [] });
++		this.notify(owner);
++	}
++
++	receive(sender, msg) {
++		if (!this.me || !sender || sender === this.me || msg?.type !== INK) return;
++		const now = performance.now();
++		let limit = this.limits.get(sender);
++		if (!limit || now - limit.start >= 1000) {
++			if (this.limits.size >= 128) this.limits.delete(this.limits.keys().next().value);
++			limit = { start: now, lines: 0, control: 0 };
++			this.limits.set(sender, limit);
++		}
++		if (msg.op === "line") {
++			if (++limit.lines > 60 || typeof msg.owner !== "string" || !validPoints(msg.points)) return;
++			const board = this.boards.get(msg.owner);
++			if (board?.enabled && board.key === msg.key) this.append(msg.owner, sender, msg.points);
++			return;
++		}
++		if (++limit.control > 12) return;
++		if (msg.op === "query") this.announce(sender);
++		if (msg.op === "state" && typeof msg.key === "string" && UUID.test(msg.key) && typeof msg.enabled === "boolean") {
++			this.replace(sender, msg.key, msg.enabled);
++		}
++	}
++
++	publish(owner, board, points) {
++		if (board !== this.boards.get(owner) || !board?.enabled || !validPoints(points)) return;
++		this.send({ type: INK, op: "line", owner, key: board.key, points });
++	}
++
++	append(owner, sender, points) {
++		const board = this.boards.get(owner);
++		if (!board?.enabled) return;
++		const segments = board.segments;
++		if (segments.length >= MAX_SEGMENTS) segments.shift();
++		segments.push({ points, color: inkColor(sender), until: performance.now() + LIFETIME });
++		const prune = () => {
++			const now = performance.now();
++			while (segments.length && segments[0].until <= now) segments.shift();
++			board.timer = segments.length ? setTimeout(prune, Math.ceil(segments[0].until - now)) : null;
++			this.notify(owner);
++		};
++		board.timer ??= setTimeout(prune, LIFETIME);
++		this.notify(owner);
++	}
++}
+diff --git a/apps/client/src/pages/index/page.jsx b/apps/client/src/pages/index/page.jsx
+index a1572e519c96be9b252f7ce211f14c03215a8c2f..d72377cfc83a88decab8f0b7f638f17c24d989f7 100644
+--- a/apps/client/src/pages/index/page.jsx
++++ b/apps/client/src/pages/index/page.jsx
+@@ -9,6 +9,7 @@ import BirdPicker from "@/components/bird-picker.jsx";
+ import Brand from "@/components/brand.jsx";
+ import Icon from "@/components/icon.jsx";
+ import SettingsPopup from "@/components/popups/settings-popup.jsx";
++import ScreenInkLayer from "@/components/screen-ink.jsx";
+ import { VolumeButton, VolumeSlider } from "@/components/volume.jsx";
+ import Wave from "@/components/wave.jsx";
+ import appConfig from "@/config.js";
+@@ -389,6 +390,7 @@ function ConferenceUserEntranceButtons({ data, preview = false }) {
+ 			runInAction(() => {
+ 				root.room.entered = true;
+ 			});
++			controller?.scanTracks?.();
+ 
+ 			if (microphone) {
+ 				await controller.publishMicrophone();
+@@ -631,6 +633,8 @@ function ConferenceUser({ data, mode = USER_MODE.default, channel = USER_CHANNEL
+ 			<div ref={audioContainerRef}></div>
+ 			<div className={styles.conference_user_video_container} ref={videoContainerRef}>
+ 				<video style={mirrorCamera && main && channel === USER_CHANNEL.personality && mediaInProgress ? { transform: "scaleX(-1)" } : null} autoPlay={true} playsInline={true} ref={videoRef} />
++				{channel === USER_CHANNEL.screencast && mediaInProgress && controller?.ink &&
++					<ScreenInkLayer ink={controller.ink} owner={data.identity} videoRef={videoRef} compact={mode === USER_MODE.minimized} />}
+ 			</div>
+ 			<div className={cn(styles.conference_user_avatar, mediaInProgress ? styles.conference_user_avatar_video : null)}>
+ 				<Bird singing={speaking && microphone} flip={!main} perched />
+diff --git a/apps/client/src/pages/index/page.module.css b/apps/client/src/pages/index/page.module.css
+index 451040474dadbec2bc992e817eeb51b88a00bd3d..b869e4e8fcd8fde0dfef9b367d6f6a489ac275ea 100644
+--- a/apps/client/src/pages/index/page.module.css
++++ b/apps/client/src/pages/index/page.module.css
+@@ -274,6 +274,7 @@
+ .conference_user_video_container {
+ 	position: absolute;
+ 	inset: 0;
++	container-type: inline-size;
+ 
+ 	overflow: hidden;
+ 	border-radius: 12px;
+diff --git a/apps/client/tests/screen-ink.spec.js b/apps/client/tests/screen-ink.spec.js
+new file mode 100644
+index 0000000000000000000000000000000000000000..42b75f83a760506b4f090e044e735ceac9e3e4a0
+--- /dev/null
++++ b/apps/client/tests/screen-ink.spec.js
+@@ -0,0 +1,116 @@
++import { randomUUID } from "node:crypto";
++
++import { expect, test } from "@playwright/test";
++
++import { INK, ScreenInk } from "../src/controllers/screen-ink.js";
++
++test("owner control, isolation, validation and stale packets", () => {
++	const room = new ScreenInk(() => {});
++	const tracks = { alice: { screencast: true, screencastSid: "first" } };
++	room.sync("alice", tracks);
++	const key = room.boards.get("alice").key;
++	const line = { type: INK, op: "line", owner: "alice", key, points: [ 123, 456 ] };
++	room.receive("bob", { type: INK, op: "state", key: randomUUID(), enabled: false });
++	room.receive("bob", { ...line, points: [ 0, -1 ] });
++	room.receive("bob", { ...line, points: Array(66).fill(0) });
++	expect(room.boards.get("alice").segments).toHaveLength(0);
++	room.receive("bob", line);
++	expect(room.boards.get("alice").segments).toHaveLength(1);
++	room.clear(true);
++	room.receive("bob", line);
++	expect(room.boards.get("alice").segments).toHaveLength(0);
++	room.sync("alice", {});
++	expect(room.boards.size).toBe(0);
++	room.reset();
++});
++
++const tool = (page, name) => page.getByRole("button", { name, exact: true });
++const layer = (page) => page.locator("canvas[data-drawing]");
++const visibleInk = (canvas) => canvas.evaluate((el) => {
++	const ctx = el.getContext("2d");
++	return ctx.getImageData(el.width / 2 - 4, el.height / 2 - 4, 8, 8).data.some((v) => v > 0);
++});
++
++async function draw(page) {
++	await tool(page, "Draw on screen").click();
++	const box = await layer(page).boundingBox();
++	await page.mouse.move(box.x + box.width * 0.3, box.y + box.height / 2);
++	await page.mouse.down();
++	await page.mouse.move(box.x + box.width * 0.7, box.y + box.height / 2, { steps: 12 });
++	await page.mouse.up();
++	await page.keyboard.press("Escape");
++	await expect(layer(page)).toHaveAttribute("data-drawing", "false");
++}
++
++for (const mode of [ "sfu", "p2p" ]) {
++	test(`${mode}: ephemeral ink, late join, concurrent shares and chat`, async({ browser, browserName }) => {
++		test.skip(browserName !== "chromium" || !process.env.TEST_MEDIA || mode === "p2p" && !process.env.TEST_P2P);
++		test.setTimeout(90000);
++		const path = (mode === "p2p" ? "/p2p/" : "/") + randomUUID();
++		const pages = [];
++		const errors = [];
++		async function join() {
++			const context = await browser.newContext({ locale: "en-US", serviceWorkers: "block", permissions: [ "camera", "microphone" ] });
++			const page = await context.newPage();
++			pages.push(page);
++			page.on("pageerror", (e) => errors.push(e.message));
++			await page.addInitScript(() => {
++				navigator.mediaDevices.getDisplayMedia = () => navigator.mediaDevices.getUserMedia({ video: true, audio: false });
++			});
++			await page.goto(path);
++			await page.getByRole("button", { name: /Join/ }).click();
++			return page;
++		}
++		const share = (page) => page.locator("button[data-shortcut=S]").click();
++		const chat = (page) => page.locator("button[data-shortcut=C]").click();
++		try {
++			const a = await join(), b = await join();
++			await share(a);
++			await expect(layer(b)).toBeVisible({ timeout: 20000 });
++			await draw(b);
++			await expect.poll(() => visibleInk(layer(a))).toBe(true);
++			await chat(a);
++			await expect.poll(() => visibleInk(layer(a))).toBe(true);
++			await tool(a, "Enlarge participant").first().click();
++			await expect.poll(() => visibleInk(layer(a))).toBe(true);
++			await tool(a, "Theater mode").first().click();
++			await expect.poll(() => visibleInk(layer(a))).toBe(true);
++			await tool(a, "Return to grid").click();
++			await expect.poll(() => visibleInk(layer(a))).toBe(true);
++			await tool(a, "Clear drawings").click();
++			await expect.poll(() => visibleInk(layer(b))).toBe(false);
++			await tool(a, "Disable drawing").click();
++			await expect(tool(b, "Draw on screen")).toHaveCount(0);
++			await tool(a, "Enable drawing").click();
++			await expect(tool(b, "Draw on screen")).toBeVisible();
++			const c = await join();
++			await expect(layer(c)).toBeVisible({ timeout: 20000 });
++			await draw(a);
++			for (const page of [ b, c ]) await expect.poll(() => visibleInk(layer(page))).toBe(true);
++			await chat(b);
++			await a.locator("textarea").fill("ink chat check");
++			await a.locator("textarea").press("Enter");
++			await expect(b.getByText("ink chat check", { exact: true })).toBeVisible();
++			await expect.poll(() => visibleInk(layer(c)), { timeout: 8000 }).toBe(false);
++			await share(b);
++			await expect(layer(c)).toHaveCount(2, { timeout: 15000 });
++			await expect(layer(b)).toHaveCount(2, { timeout: 15000 });
++			await tool(c, "Draw on screen").first().click();
++			await c.locator("canvas[data-drawing=true]").click();
++			await c.keyboard.press("Escape");
++			await expect.poll(async() => (await Promise.all([ visibleInk(layer(b).first()), visibleInk(layer(b).last()) ])).filter(Boolean).length).toBe(1);
++			await share(a);
++			await expect(layer(c)).toHaveCount(1, { timeout: 15000 });
++			await expect(layer(b)).toHaveCount(1, { timeout: 15000 });
++			await tool(b, "Clear drawings").click();
++			await expect.poll(() => visibleInk(layer(c))).toBe(false);
++			await draw(c);
++			await expect.poll(() => visibleInk(layer(b))).toBe(true);
++			await share(b);
++			await expect(layer(c)).toHaveCount(0, { timeout: 15000 });
++			expect(errors).toEqual([]);
++		} finally {
++			await Promise.all(pages.map((page) => page.context().close()));
++		}
++	});
++}
