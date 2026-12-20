@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Disposable GitHub-hosted runner only. Never point this script at a deployment.
 set -Eeuo pipefail
-trap 'echo "::error::Roundtrip failed in ${1:-unknown} at line $LINENO"' ERR
+trap 'echo "::error::Roundtrip failed in ${phase:-setup} at line $LINENO"' ERR
 umask 077
 [[ ${GITHUB_ACTIONS:-} == true && ${RUNNER_ENVIRONMENT:-} == github-hosted ]]
 [[ $MODE == http || $MODE == https ]]
@@ -61,7 +61,7 @@ verify() {
   wait_ready "$container"
   actual=$(docker inspect -f '{{.Image}}' "$container")
   [[ $actual == "$(image_id "$expected")" ]] || fail "Unexpected image"
-  [[ $(docker inspect -f '{{.Config.Labels | index "com.docker.compose.project"}}' "$container") == "$project" ]]
+  [[ $(docker inspect -f '{{index .Config.Labels "com.docker.compose.project"}}' "$container") == "$project" ]]
   [[ $(docker inspect -f '{{range .Mounts}}{{if eq .Destination "/data"}}{{.Name}}{{end}}{{end}}' "$container") == "${project}_sozvon-data" ]]
   local runtime
   runtime=$(runtime_digest "$container")
@@ -157,7 +157,7 @@ EOF
     verify "$after"
     ;;
   rollback)
-    [[ -f $work/ready ]] || fail "No verified baseline to roll back to"
+    if [[ ! -f $work/ready ]]; then summary "- Rollback not needed: update never started."; exit 0; fi
     start -f "$work/rollback.yaml"
     verify "$before"
     node install.mjs revert "$src"
