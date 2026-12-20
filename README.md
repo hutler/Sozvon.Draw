@@ -1,5 +1,7 @@
 # Sozvon.Draw
 
+[![Проверка обновления и отката Docker](https://github.com/hutler/Sozvon.Draw/actions/workflows/docker-roundtrip.yml/badge.svg?branch=main)](https://github.com/hutler/Sozvon.Draw/actions/workflows/docker-roundtrip.yml)
+
 Карандаш для совместного рисования на демонстрации экрана в [Sozvon](https://github.com/ufna/sozvon). Работает в браузере через LiveKit SFU и WebRTC P2P. Установите патч один раз на свой сервер. Участники открывают обновлённый сайт без установки расширений.
 
 **Sozvon уже работает в Docker?** Используйте [обновление действующего сервера](DOCKER-UPDATE.md). Для штатного единого образа в версии 1.1.0 можно собрать только клиент поверх текущего образа с сохранением тома, ключей и настроек. Между звонками потребуется перезапуск. Запрос агенту можно скопировать отсюда.

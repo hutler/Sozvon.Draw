@@ -1,0 +1,56 @@
+name: Docker update and rollback
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/docker-roundtrip.yml
+      - ci/**
+      - Dockerfile.update
+      - install.mjs
+      - sozvon-draw.patch
+      - DOCKER-UPDATE.md
+
+permissions:
+  contents: read
+
+jobs:
+  roundtrip:
+    name: Sozvon 0.114 / ${{ matrix.mode }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [http, https]
+    env:
+      MODE: ${{ matrix.mode }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1
+        with:
+          node-version: '24'
+      - name: Start official image and snapshot the running deployment
+        run: bash ci/docker-roundtrip.sh baseline
+      - name: Verify original SFU and P2P calls
+        if: matrix.mode == 'http'
+        run: bash ci/docker-roundtrip.sh original-calls
+      - name: Apply patch, build on running image and compare effective configuration
+        run: bash ci/docker-roundtrip.sh update
+      - name: Restart patched container and verify persistent data
+        run: bash ci/docker-roundtrip.sh restart
+      - name: Check SFU, P2P, chat and shared drawing in Chromium
+        if: matrix.mode == 'http'
+        run: bash ci/docker-roundtrip.sh patched-calls
+      - name: Restore exact original image and compare with baseline
+        if: always() && !cancelled()
+        run: bash ci/docker-roundtrip.sh rollback
+      - name: Verify calls after rollback
+        if: success() && matrix.mode == 'http'
+        run: bash ci/docker-roundtrip.sh restored-calls
+      - name: Remove isolated test stack and volume
+        if: always()
+        run: bash ci/docker-roundtrip.sh cleanup
