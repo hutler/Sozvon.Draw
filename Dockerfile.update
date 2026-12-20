@@ -1,0 +1,16 @@
+# Build with the patched apps/client directory as context.
+# SOZVON_BASE must be a local tag for the verified, currently running self-host image.
+ARG SOZVON_BASE=sozvon-draw-local:verified-base
+FROM node:24-bookworm-slim@sha256:55fb5f5a527ea2c5c4a95f963e48ef90aa38c7b346054fdc8ee9957a2b55d205 AS web
+WORKDIR /client
+COPY package.json package-lock.json ./
+RUN npm ci --ignore-scripts
+COPY src/ ./src/
+COPY public/ ./public/
+COPY index.html vite.config.js ./
+ENV SERVER_URL=/api/ SERVER_WS_URL=/api/ DEV_MODE=false VERSION=draw-1.1.0
+RUN npm run build
+
+FROM ${SOZVON_BASE}
+LABEL io.github.hutler.sozvon-draw.version="1.1.0"
+COPY --from=web /client/dist/ /app/public/

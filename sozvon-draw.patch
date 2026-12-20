@@ -1,9 +1,11 @@
 diff --git a/apps/client/src/assets/ar.json b/apps/client/src/assets/ar.json
-index 9c522ca2bf8fbd5940bd61ce50eb77f63b4dbe84..33cf335ed5bcbb3ffaf288e6d3e08bd2fd47ec44 100644
+index 9c522ca2bf8fbd5940bd61ce50eb77f63b4dbe84..9030b71e68e398bdea853842821d96c121566af4 100644
 --- a/apps/client/src/assets/ar.json
 +++ b/apps/client/src/assets/ar.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "عرض الرسومات لمدة {seconds} ثانية",
++	"ink.seconds": "{seconds} ث",
 +	"ink.draw": "الرسم على الشاشة",
 +	"ink.clear": "مسح الرسومات",
 +	"ink.lock": "تعطيل الرسم",
@@ -12,11 +14,13 @@ index 9c522ca2bf8fbd5940bd61ce50eb77f63b4dbe84..33cf335ed5bcbb3ffaf288e6d3e08bd2
  	"menu.create_p2p_meeting": "إنشاء اجتماع P2P",
  	"menu.p2p_hint": "أقصى خصوصية",
 diff --git a/apps/client/src/assets/de.json b/apps/client/src/assets/de.json
-index 21b0ba7eb763ecb8f04c57d130ec48a697932e97..e2a957e4ec6e0fa2483ca69cfab309bacc1dd3b1 100644
+index 21b0ba7eb763ecb8f04c57d130ec48a697932e97..64af9d3d3d3aba3e4d82fa1835908a3722e3e6fa 100644
 --- a/apps/client/src/assets/de.json
 +++ b/apps/client/src/assets/de.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "Zeichnungen {seconds} Sekunden anzeigen",
++	"ink.seconds": "{seconds} s",
 +	"ink.draw": "Auf dem Bildschirm zeichnen",
 +	"ink.clear": "Zeichnungen löschen",
 +	"ink.lock": "Zeichnen sperren",
@@ -25,11 +29,13 @@ index 21b0ba7eb763ecb8f04c57d130ec48a697932e97..e2a957e4ec6e0fa2483ca69cfab309ba
  	"menu.create_p2p_meeting": "P2P-Meeting erstellen",
  	"menu.p2p_hint": "maximale Privatsphäre",
 diff --git a/apps/client/src/assets/en.json b/apps/client/src/assets/en.json
-index 613186a57ef15db55dd46151383357194754dacc..b61973a055abc0e7f2940cc4a045efb8b4005224 100644
+index 613186a57ef15db55dd46151383357194754dacc..966b937ed29e9f38d22b2c41e990cc51f53e84fa 100644
 --- a/apps/client/src/assets/en.json
 +++ b/apps/client/src/assets/en.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "Show drawings for {seconds} seconds",
++	"ink.seconds": "{seconds}s",
 +	"ink.draw": "Draw on screen",
 +	"ink.clear": "Clear drawings",
 +	"ink.lock": "Disable drawing",
@@ -38,11 +44,13 @@ index 613186a57ef15db55dd46151383357194754dacc..b61973a055abc0e7f2940cc4a045efb8
  	"menu.create_p2p_meeting": "Create P2P meeting",
  	"menu.p2p_hint": "maximum privacy",
 diff --git a/apps/client/src/assets/es.json b/apps/client/src/assets/es.json
-index 1eef00c2b30b0489e82c171255698a2f49f5007e..c49503cafc09d025023b179b6d5105fff54e8c16 100644
+index 1eef00c2b30b0489e82c171255698a2f49f5007e..18efeced75a16e13f3a809e7bc505e642d1c2bd4 100644
 --- a/apps/client/src/assets/es.json
 +++ b/apps/client/src/assets/es.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "Mostrar dibujos durante {seconds} segundos",
++	"ink.seconds": "{seconds} s",
 +	"ink.draw": "Dibujar en pantalla",
 +	"ink.clear": "Borrar dibujos",
 +	"ink.lock": "Desactivar dibujo",
@@ -51,11 +59,13 @@ index 1eef00c2b30b0489e82c171255698a2f49f5007e..c49503cafc09d025023b179b6d5105ff
  	"menu.create_p2p_meeting": "Crear reunión P2P",
  	"menu.p2p_hint": "máxima privacidad",
 diff --git a/apps/client/src/assets/fr.json b/apps/client/src/assets/fr.json
-index e04d839dce09378ac8778b0dd1ac7bbe1b23c17c..fc12690def6bd5558a89e5d90fdbb35b0cfaeaea 100644
+index e04d839dce09378ac8778b0dd1ac7bbe1b23c17c..efcd93f75113b54fd906bf19a69a09677fb135c9 100644
 --- a/apps/client/src/assets/fr.json
 +++ b/apps/client/src/assets/fr.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "Afficher les dessins pendant {seconds} secondes",
++	"ink.seconds": "{seconds} s",
 +	"ink.draw": "Dessiner à l’écran",
 +	"ink.clear": "Effacer les dessins",
 +	"ink.lock": "Désactiver le dessin",
@@ -64,11 +74,13 @@ index e04d839dce09378ac8778b0dd1ac7bbe1b23c17c..fc12690def6bd5558a89e5d90fdbb35b
  	"menu.create_p2p_meeting": "Créer une réunion P2P",
  	"menu.p2p_hint": "confidentialité maximale",
 diff --git a/apps/client/src/assets/ja.json b/apps/client/src/assets/ja.json
-index 109bcd59743f6490cd97cf8df59a3761c533c1a3..0da54f2aa3d970cb907c610a932d72a629062044 100644
+index 109bcd59743f6490cd97cf8df59a3761c533c1a3..9fd93b0e4e1d2d5419a626268c92315b76d7a2aa 100644
 --- a/apps/client/src/assets/ja.json
 +++ b/apps/client/src/assets/ja.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "描画を{seconds}秒間表示",
++	"ink.seconds": "{seconds}秒",
 +	"ink.draw": "画面に描く",
 +	"ink.clear": "描画を消去",
 +	"ink.lock": "描画を禁止",
@@ -77,11 +89,13 @@ index 109bcd59743f6490cd97cf8df59a3761c533c1a3..0da54f2aa3d970cb907c610a932d72a6
  	"menu.create_p2p_meeting": "P2P会議を作成",
  	"menu.p2p_hint": "最大限のプライバシー",
 diff --git a/apps/client/src/assets/ko.json b/apps/client/src/assets/ko.json
-index 649955c1211728f920b96280cbfd187df8f1107f..9c38c7f337defa652479d4ce96907690d8b52036 100644
+index 649955c1211728f920b96280cbfd187df8f1107f..cf2f2f05c7af271b464205ac97db35b392b3f5fb 100644
 --- a/apps/client/src/assets/ko.json
 +++ b/apps/client/src/assets/ko.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "그림을 {seconds}초 동안 표시",
++	"ink.seconds": "{seconds}초",
 +	"ink.draw": "화면에 그리기",
 +	"ink.clear": "그림 지우기",
 +	"ink.lock": "그리기 금지",
@@ -90,11 +104,13 @@ index 649955c1211728f920b96280cbfd187df8f1107f..9c38c7f337defa652479d4ce96907690
  	"menu.create_p2p_meeting": "P2P 회의 만들기",
  	"menu.p2p_hint": "최대 프라이버시",
 diff --git a/apps/client/src/assets/pt.json b/apps/client/src/assets/pt.json
-index 9152ef194cca67ae1152c052d5ad00ae9b78df27..cc524c5b91163b8cbbddb47f8d07d45f7d6af786 100644
+index 9152ef194cca67ae1152c052d5ad00ae9b78df27..fe5be00337b9786de132269b8070649461593f94 100644
 --- a/apps/client/src/assets/pt.json
 +++ b/apps/client/src/assets/pt.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "Mostrar desenhos por {seconds} segundos",
++	"ink.seconds": "{seconds} s",
 +	"ink.draw": "Desenhar na tela",
 +	"ink.clear": "Limpar desenhos",
 +	"ink.lock": "Desativar desenho",
@@ -103,11 +119,13 @@ index 9152ef194cca67ae1152c052d5ad00ae9b78df27..cc524c5b91163b8cbbddb47f8d07d45f
  	"menu.create_p2p_meeting": "Criar reunião P2P",
  	"menu.p2p_hint": "privacidade máxima",
 diff --git a/apps/client/src/assets/ru.json b/apps/client/src/assets/ru.json
-index a94a811777f79fcc9c8c601b01e32f8542661b16..3803a785c14484fabf5bf96248b83a85745986e3 100644
+index a94a811777f79fcc9c8c601b01e32f8542661b16..450333168ff0aed73d8c38e644363e66205e947d 100644
 --- a/apps/client/src/assets/ru.json
 +++ b/apps/client/src/assets/ru.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "Показывать рисунки {seconds} с",
++	"ink.seconds": "{seconds} с",
 +	"ink.draw": "Рисовать на экране",
 +	"ink.clear": "Очистить рисунки",
 +	"ink.lock": "Запретить рисование",
@@ -116,11 +134,13 @@ index a94a811777f79fcc9c8c601b01e32f8542661b16..3803a785c14484fabf5bf96248b83a85
  	"menu.create_p2p_meeting": "Создать P2P встречу",
  	"menu.p2p_hint": "максимум приватности",
 diff --git a/apps/client/src/assets/zh.json b/apps/client/src/assets/zh.json
-index f60b0726d7d4ddfdaaf64e9d89aa1fd84f587497..ba21c448a2d6ab28752aac85235c7be8c3828821 100644
+index f60b0726d7d4ddfdaaf64e9d89aa1fd84f587497..2237e006d25f69ee7d144b3c860953b2b276ee6b 100644
 --- a/apps/client/src/assets/zh.json
 +++ b/apps/client/src/assets/zh.json
-@@ -1,4 +1,8 @@
+@@ -1,4 +1,10 @@
  {
++	"ink.duration": "显示绘图 {seconds} 秒",
++	"ink.seconds": "{seconds}秒",
 +	"ink.draw": "在屏幕上绘制",
 +	"ink.clear": "清除绘图",
 +	"ink.lock": "禁止绘图",
@@ -144,10 +164,10 @@ index 9508c11e67df366c67cc3c845e2d27c35121affa..fe36132f41f442c0317aae0bca76a800
  	arrow: <><path d="M5 12h14M13 6l6 6-6 6" /></>,
 diff --git a/apps/client/src/components/screen-ink.jsx b/apps/client/src/components/screen-ink.jsx
 new file mode 100644
-index 0000000000000000000000000000000000000000..4d5e9932cbda0b88526efeab7b953e4232bb896a
+index 0000000000000000000000000000000000000000..dd391d1b4a14f7825867641de02a08d5d9f10d46
 --- /dev/null
 +++ b/apps/client/src/components/screen-ink.jsx
-@@ -0,0 +1,166 @@
+@@ -0,0 +1,171 @@
 +import React, { useEffect, useRef, useState, useSyncExternalStore } from "react";
 +
 +import Icon from "@/components/icon.jsx";
@@ -170,6 +190,7 @@ index 0000000000000000000000000000000000000000..4d5e9932cbda0b88526efeab7b953e42
 +
 +export default function ScreenInkLayer({ ink, owner, videoRef, compact }) {
 +	const board = useSyncExternalStore(ink.subscribe, () => ink.boards.get(owner));
++	const lifetime = useSyncExternalStore(ink.subscribe, () => ink.boards.get(owner)?.lifetime);
 +	const [ active, setActive ] = useState(false);
 +	const canvasRef = useRef(null);
 +	const enabled = board?.enabled;
@@ -304,11 +325,15 @@ index 0000000000000000000000000000000000000000..4d5e9932cbda0b88526efeab7b953e42
 +
 +	if (!board?.key) return null;
 +	const pencil = t("ink.draw");
++	const duration = t("ink.duration").replace("{seconds}", lifetime === 40000 ? "5" : "40");
 +	const lock = t(enabled ? "ink.lock" : "ink.unlock");
 +	return <>
 +		<canvas ref={canvasRef} className={styles.canvas} data-drawing={!!drawing} aria-hidden="true" data-no-driving-gesture={drawing || undefined} />
 +		{!compact && (mine || enabled) && <div className={styles.tools} data-no-driving-gesture style={{ "--ink": color }}>
 +			{enabled && <button type="button" aria-label={pencil} title={pencil} aria-pressed={!!drawing} onClick={() => setActive(!active)}><Icon name="edit" size={18} /></button>}
++			{mine && enabled && <button type="button" className={styles.duration} aria-label={duration} title={duration} onClick={() => ink.toggleLifetime()}>
++				{t("ink.seconds").replace("{seconds}", String(lifetime / 1000))}
++			</button>}
 +			{mine && enabled && <button type="button" aria-label={t("ink.clear")} title={t("ink.clear")} onClick={() => ink.clear(true)}><Icon name="eraser" size={18} /></button>}
 +			{mine && <button type="button" aria-label={lock} title={lock} aria-pressed={!enabled} onClick={() => ink.clear(!enabled)}><Icon name={enabled ? "unlocked" : "locked"} size={17} /></button>}
 +		</div>}
@@ -316,10 +341,10 @@ index 0000000000000000000000000000000000000000..4d5e9932cbda0b88526efeab7b953e42
 +}
 diff --git a/apps/client/src/components/screen-ink.module.css b/apps/client/src/components/screen-ink.module.css
 new file mode 100644
-index 0000000000000000000000000000000000000000..41d8f38c1ab79766091615ae7a28e9b69a200aaf
+index 0000000000000000000000000000000000000000..80cb3a53437d2cf9de989d7f47355c756b05c7de
 --- /dev/null
 +++ b/apps/client/src/components/screen-ink.module.css
-@@ -0,0 +1,54 @@
+@@ -0,0 +1,58 @@
 +.canvas {
 +	position: absolute;
 +	left: 50%;
@@ -365,14 +390,18 @@ index 0000000000000000000000000000000000000000..41d8f38c1ab79766091615ae7a28e9b6
 +.tools button:hover { background: #ffffff29; }
 +.tools button[aria-pressed="true"] { background: var(--ink); color: #141721; }
 +.tools button:focus-visible { outline: 2px solid white; }
++.tools .duration { width: auto; min-width: 38px; padding: 0 4px; font-size: 13px; font-weight: 600; white-space: nowrap; }
 +
 +@media (pointer: coarse) {
 +	.tools button { width: 37px; height: 37px; }
 +}
 +
-+@container (max-width: 265px) {
++@container (max-width: 300px) {
 +	.tools { top: 4px; inset-inline-start: 4px; gap: 0; }
 +	.tools button { width: 28px; height: 28px; }
++}
++@container (max-width: 225px) {
++	.tools { display: grid; grid-template-columns: auto auto; }
 +}
 diff --git a/apps/client/src/controllers/base-room-controller.js b/apps/client/src/controllers/base-room-controller.js
 index f9c9445da69fb5e05e4846600b0917ab0da26505..c29824a733ef03eab11db787cea46d174a14dd19 100644
@@ -612,14 +641,14 @@ index 7b86dc5cdbc744660125e5be1b7853873b5e59ac..af6f803ad0b752f3f795a0700d7371cf
  				this.scheduleReconnect(roomId);
 diff --git a/apps/client/src/controllers/screen-ink.js b/apps/client/src/controllers/screen-ink.js
 new file mode 100644
-index 0000000000000000000000000000000000000000..afe7dcb0c2493128de72aed73248250b299c80f9
+index 0000000000000000000000000000000000000000..667ea7d418e942a572384f64112e9d18e2995e9c
 --- /dev/null
 +++ b/apps/client/src/controllers/screen-ink.js
-@@ -0,0 +1,135 @@
+@@ -0,0 +1,160 @@
 +export const INK = "draw.v1";
-+export const LIFETIME = 5000;
++const LONG = 40000, SHORT = 5000;
 +const UUID = /^[a-f0-9-]{36}$/;
-+const MAX_SEGMENTS = 900;
++const MAX_SEGMENTS = 4096;
 +
 +export function inkColor(identity) {
 +	let hash = 0;
@@ -673,7 +702,7 @@ index 0000000000000000000000000000000000000000..afe7dcb0c2493128de72aed73248250b
 +		}
 +		for (const [ owner, track ] of Object.entries(tracks)) {
 +			if (!track.screencast || this.boards.has(owner)) continue;
-+			const board = { sid: track.screencastSid, segments: [] };
++			const board = { sid: track.screencastSid, segments: [], lifetime: LONG };
 +			this.boards.set(owner, board);
 +			if (owner === me) {
 +				this.clear(this.lockedSid !== board.sid);
@@ -688,23 +717,44 @@ index 0000000000000000000000000000000000000000..afe7dcb0c2493128de72aed73248250b
 +
 +	announce(target) {
 +		const board = this.boards.get(this.me);
-+		if (board?.key) this.send({ type: INK, op: "state", key: board.key, enabled: board.enabled }, target);
++		if (board?.key) this.send({ type: INK, op: "state", key: board.key, enabled: board.enabled, lifetime: board.lifetime }, target);
++	}
++
++	toggleLifetime() {
++		const board = this.boards.get(this.me);
++		if (!board?.enabled) return;
++		this.retime(this.me, board.lifetime === LONG ? SHORT : LONG);
++		this.announce();
++	}
++
++	retime(owner, lifetime) {
++		const board = this.boards.get(owner);
++		if (!board || lifetime === board.lifetime) return;
++		const now = performance.now();
++		for (const segment of board.segments) {
++			// A background tab may still contain expired points. Never revive them.
++			if (segment.until > now) segment.until += lifetime - board.lifetime;
++		}
++		board.lifetime = lifetime;
++		clearTimeout(board.timer);
++		this.prune(owner, board);
 +	}
 +
 +	// A fresh key also invalidates packets still in flight at clear/lock time.
 +	clear(enabled) {
 +		if (!this.boards.has(this.me)) return;
 +		this.lockedSid = enabled ? null : this.boards.get(this.me).sid;
-+		this.replace(this.me, crypto.randomUUID(), enabled);
++		this.replace(this.me, crypto.randomUUID(), enabled, this.boards.get(this.me).lifetime);
 +		this.announce();
 +	}
 +
-+	replace(owner, key, enabled) {
++	replace(owner, key, enabled, lifetime) {
 +		const board = this.boards.get(owner);
-+		if (!board || board.key === key) return;
++		if (!board) return;
++		if (board.key === key) return this.retime(owner, lifetime);
 +		clearTimeout(board.timer);
 +		clearTimeout(board.retry);
-+		this.boards.set(owner, { sid: board.sid, key, enabled, segments: [] });
++		this.boards.set(owner, { sid: board.sid, key, enabled, lifetime, segments: [] });
 +		this.notify(owner);
 +	}
 +
@@ -726,7 +776,9 @@ index 0000000000000000000000000000000000000000..afe7dcb0c2493128de72aed73248250b
 +		if (++limit.control > 12) return;
 +		if (msg.op === "query") this.announce(sender);
 +		if (msg.op === "state" && typeof msg.key === "string" && UUID.test(msg.key) && typeof msg.enabled === "boolean") {
-+			this.replace(sender, msg.key, msg.enabled);
++			// Presenters on v1.0 always use the original five seconds.
++			if (msg.lifetime !== undefined && msg.lifetime !== SHORT && msg.lifetime !== LONG) return;
++			this.replace(sender, msg.key, msg.enabled, msg.lifetime ?? SHORT);
 +		}
 +	}
 +
@@ -740,14 +792,16 @@ index 0000000000000000000000000000000000000000..afe7dcb0c2493128de72aed73248250b
 +		if (!board?.enabled) return;
 +		const segments = board.segments;
 +		if (segments.length >= MAX_SEGMENTS) segments.shift();
-+		segments.push({ points, color: inkColor(sender), until: performance.now() + LIFETIME });
-+		const prune = () => {
-+			const now = performance.now();
-+			while (segments.length && segments[0].until <= now) segments.shift();
-+			board.timer = segments.length ? setTimeout(prune, Math.ceil(segments[0].until - now)) : null;
-+			this.notify(owner);
-+		};
-+		board.timer ??= setTimeout(prune, LIFETIME);
++		segments.push({ points, color: inkColor(sender), until: performance.now() + board.lifetime });
++		board.timer ??= setTimeout(() => this.prune(owner, board), board.lifetime);
++		this.notify(owner);
++	}
++
++	prune(owner, board) {
++		const now = performance.now();
++		const segments = board.segments;
++		while (segments.length && segments[0].until <= now) segments.shift();
++		board.timer = segments.length ? setTimeout(() => this.prune(owner, board), Math.ceil(segments[0].until - now)) : null;
 +		this.notify(owner);
 +	}
 +}
@@ -794,10 +848,10 @@ index 451040474dadbec2bc992e817eeb51b88a00bd3d..b869e4e8fcd8fde0dfef9b367d6f6a48
  	border-radius: 12px;
 diff --git a/apps/client/tests/screen-ink.spec.js b/apps/client/tests/screen-ink.spec.js
 new file mode 100644
-index 0000000000000000000000000000000000000000..42b75f83a760506b4f090e044e735ceac9e3e4a0
+index 0000000000000000000000000000000000000000..3f9bf809828ab8e8f1e75dc369f765025e0c65f5
 --- /dev/null
 +++ b/apps/client/tests/screen-ink.spec.js
-@@ -0,0 +1,116 @@
+@@ -0,0 +1,162 @@
 +import { randomUUID } from "node:crypto";
 +
 +import { expect, test } from "@playwright/test";
@@ -822,6 +876,33 @@ index 0000000000000000000000000000000000000000..42b75f83a760506b4f090e044e735cea
 +	room.sync("alice", {});
 +	expect(room.boards.size).toBe(0);
 +	room.reset();
++});
++
++test("duration is per share, preserves age and only accepts the owner", () => {
++	const room = new ScreenInk(() => {});
++	try {
++		room.sync("alice", { alice: { screencast: true, screencastSid: "a" }, bob: { screencast: true, screencastSid: "b" } });
++		const a = room.boards.get("alice");
++		expect(a.lifetime).toBe(40000);
++		room.append("alice", "bob", [ 1, 2 ]);
++		const deadline = a.segments[0].until;
++		room.toggleLifetime();
++		expect(a.segments[0].until).toBeCloseTo(deadline - 35000);
++		room.toggleLifetime();
++		expect(a.segments[0].until).toBeCloseTo(deadline);
++		const state = { type: INK, op: "state", key: randomUUID(), enabled: true };
++		room.receive("bob", state);
++		expect(room.boards.get("bob").lifetime).toBe(5000);
++		room.receive("bob", { ...state, lifetime: 999999 });
++		expect(room.boards.get("bob").lifetime).toBe(5000);
++		expect(a.lifetime).toBe(40000);
++		room.toggleLifetime();
++		a.segments[0].until = performance.now() - 1;
++		room.toggleLifetime();
++		expect(a.segments).toHaveLength(0);
++	} finally {
++		room.reset();
++	}
 +});
 +
 +const tool = (page, name) => page.getByRole("button", { name, exact: true });
@@ -883,14 +964,33 @@ index 0000000000000000000000000000000000000000..42b75f83a760506b4f090e044e735cea
 +			await expect(tool(b, "Draw on screen")).toHaveCount(0);
 +			await tool(a, "Enable drawing").click();
 +			await expect(tool(b, "Draw on screen")).toBeVisible();
++			const short = tool(a, "Show drawings for 5 seconds");
++			const long = tool(a, "Show drawings for 40 seconds");
++			await expect(short).toHaveText("40s");
++			await expect(tool(b, "Show drawings for 5 seconds")).toHaveCount(0);
++			await short.click();
 +			const c = await join();
 +			await expect(layer(c)).toBeVisible({ timeout: 20000 });
 +			await draw(a);
 +			for (const page of [ b, c ]) await expect.poll(() => visibleInk(layer(page))).toBe(true);
++			await long.click();
++			await expect(short).toHaveText("40s");
 +			await chat(b);
 +			await a.locator("textarea").fill("ink chat check");
 +			await a.locator("textarea").press("Enter");
 +			await expect(b.getByText("ink chat check", { exact: true })).toBeVisible();
++			await c.waitForTimeout(5500);
++			for (const page of [ a, b, c ]) expect(await visibleInk(layer(page))).toBe(true);
++			if (mode === "sfu") {
++				await c.waitForTimeout(30000);
++				expect(await visibleInk(layer(c))).toBe(true);
++				await expect.poll(() => visibleInk(layer(c)), { timeout: 7000 }).toBe(false);
++			}
++			await short.click();
++			await expect(long).toHaveText("5s");
++			for (const page of [ a, b, c ]) await expect.poll(() => visibleInk(layer(page)), { timeout: 2000 }).toBe(false);
++			await draw(b);
++			await expect.poll(() => visibleInk(layer(c))).toBe(true);
 +			await expect.poll(() => visibleInk(layer(c)), { timeout: 8000 }).toBe(false);
 +			await share(b);
 +			await expect(layer(c)).toHaveCount(2, { timeout: 15000 });

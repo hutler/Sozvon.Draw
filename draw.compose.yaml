@@ -1,4 +1,4 @@
 services:
   sozvon:
-    image: sozvon-draw:1.0.0
+    image: sozvon-draw:1.1.0
     pull_policy: never
